@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Order summary card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    span,p{
+      color: rgb(88, 87, 87);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .Order-Summary {
+      margin-top: 15px;
+      padding: 0;
+      padding-bottom: 25px;
+      max-width: 550px;
+
+      background-color: white;
+      border-radius: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
+      row-gap: 15px;
+
+      box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    }
+
+    .music-box {
+      width: 80%;
+      background-color: #dbe1f883;
+      border-radius: 8px;
+      padding: 10px;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      column-gap: 20px;
+    }
+
+    .price {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-self: center;
+      flex-grow: 2;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: rgb(51, 51, 51);
+      text-align: center;
+    }
+
+    .expert {
+      text-align: center;
+    }
+
+    .w-100 {
+      width: 100%;
+    }
+
+    .w-65 {
+      width: 65%;
+    }
+
+    button{
+      width: 85%;
+
+      background-color: blue;
+      color: white;
+      font-weight: 900;
+      border: 0;
+      border-radius: 15px;
+      padding: 15px;
+    }
+
+    a{
+     color: hsl(228, 45%, 44%); 
+     font-weight: 700;
+     text-decoration: underline;
+    }
+
+
+
+    .grow-1 {
+      flex-grow: 1;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <section>
+
+    <div class="Order-Summary">
+
+      <img src="images/illustration-hero.svg" alt="" srcset="" class="w-100">
+
+      <h2>Order Summary</h2>
+
+      <p class="expert w-65">You can now listen to millions of songs, audiobooks, and podcasts on any
+        device anywhere you like!
+      </p>
+
+      <div class="music-box">
+        <img src="images/icon-music.svg" alt="">
+        <div class="price">
+          <h3>Annual Plan</h3>
+          <span>$59.99/year</span>
+        </div>
+
+        <a>Change</a>
+      </div>
+
+      <button>Proceed to Payment</button>
+      <span>Cancel Order</span>
+
+
+    </div>
+
+  </section>
+
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+
+</html>
